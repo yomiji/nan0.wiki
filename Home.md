@@ -72,6 +72,6 @@ Each of these finalizers can take the following set of base options:
 
 The DNS finalizers take one of two special options:
 - **nan0.Default** (flag, default auto-client behavior which will block
-  thread until a server broadcasts with **nan0.ServiceDiscovery**)
+  thread until a server broadcasts with *nan0.ServiceDiscovery*)
 - **nan0.WithTimeout(time.Duration)** (method, enables a timeout that
   will expire the client's search for a server)
