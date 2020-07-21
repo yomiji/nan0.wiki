@@ -76,3 +76,14 @@ The DNS finalizers take one of two special options:
   thread until a server broadcasts with *nan0.ServiceDiscovery*)
 - **nan0.WithTimeout(time.Duration)** (method, enables a timeout that
   will expire the client's search for a server)
+
+Finally special options are exclusive to websocket finalizers. These
+options are not allowed to be used in the TCP finalizers:
+- **nan0.SecureWs(TLSConfig)** (func, enable tls security; use
+  "CertFile" and "KeyFile" to identify path of certificate and key pem
+  files *\[server\]*; clients configure the tls.Config embedded struct
+  *\[client, auto-client\]*)
+- **nan0.AddOrigins(...string)** (func, add origin checks to websocket
+  handler, strings parsed to urls *\[server\]*)
+- **nan0.AppendOrigins(...\*url.URL)** (func, add origin checks to
+  websocket, urls only *\[server\]*)
