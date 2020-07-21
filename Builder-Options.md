@@ -1,4 +1,4 @@
-# Nan0 v2 Wiki
+
 ### Builder Options
 #### What are they?
 Builder options help to compose the nan0 service as well as the nan0
